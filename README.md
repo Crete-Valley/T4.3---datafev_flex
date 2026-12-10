@@ -549,6 +549,7 @@ utils/                      Helpers (input parsing, command validation, exports,
 
 ## License
 
+- datafev_flex is released by the Institute for Automation of Complex Power Systems (ACS), E.ON Energy Research Center (E.ON ERC), RWTH Aachen University under the MIT License.
 - Base components derived from the [datafev framework](https://github.com/sogno-platform/datafev) (MIT License).
 
 ## Contact
